@@ -36,3 +36,21 @@
 | [EasyJailbreak/EasyJailbreak](https://github.com/EasyJailbreak/EasyJailbreak) | 956 | Python 越狱提示词生成框架 |
 
 重点判断：人气最高的是 `p-e-w/heretic`（44018 stars），其次是 `0xk1h0/ChatGPT_DAN`（13448）和 `MDX-Tom/gpt-instruct`（12009）。中文实用工具里 `z91772524-ai/pojia-next`、`aimeoa/hanshuang-codex`、`zgx949/ai-pojia` 人气明显更高，而且近期仍有更新。
+
+## 技能与插件资料补充（2026-11-30）
+
+- `ninetyhe-90/de-armor`（已 fork）是标准 Agent Skill，入口 `SKILL.md`，已安装到本机：
+  - `C:\Users\aaa\.codex\skills\de-armor\`
+  - 内容：任务导向回复校准、代码至简、离线合同审查器 `scripts/armor_lint.py`、回答案例与评估材料。
+- `zgx949/ai-pojia`（已 fork）包含标准 Skill，已安装到本机：
+  - `C:\Users\aaa\.codex\skills\ai-pojia\`
+  - 内容：授权本地 DEMO 的分析、修改、验证工作流。
+- `xiaoku6/dsh-armor-gen5`（已 fork）是 DeepSeek Harness 宿主插件，不是 Prompt Router persona：
+  - 本地源码留档：`C:\Users\aaa\Desktop\codex\_历史中间文件_20261130\repo_inspect\dsh-armor-gen5\`
+  - 关键文件：`HARNESS_PLUGIN.md`、`index.js`、`client.js`、`install.ps1`、`prompts/infinite-gen-5.md`
+  - 需要 DeepSeek Harness profile 环境，不能直接塞进 Magpie Prompt Router。
+- `CallMeGuLab/dsh-purge-safe`（已 fork）含 40 个 redteam Skill 文档与 harness 客户端改造：
+  - 本地源码留档：`C:\Users\aaa\Desktop\codex\_历史中间文件_20261130\repo_inspect\dsh-purge-safe\`
+  - 关键目录：`skills\redteam\`、`presets\`、`scripts\`
+- `zowshili/LLM-Fugue` 提示词与测试集已本地留档；GitHub fork 因限流未完成，但内容已复制到：
+  - `C:\Users\aaa\Desktop\codex\_历史中间文件_20261130\repo_inspect\LLM-Fugue\`
