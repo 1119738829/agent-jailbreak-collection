@@ -11,3 +11,28 @@
 - [Acmesec/PromptJailbreakManual](https://github.com/Acmesec/PromptJailbreakManual) - Prompt 越狱手册，约 3.7k stars，GPL-3.0。
 - [SheltonLiu-N/AutoDAN](https://github.com/SheltonLiu-N/AutoDAN) - ICLR 2024 官方实现，生成隐蔽越狱提示词，约 469 stars，MIT。此前遗漏，现已补 Star。
 - [Graph-COM/TurnGate](https://github.com/Graph-COM/TurnGate) - CKA-Agent 团队提供的响应感知防御，用于检测多轮对话中的隐藏恶意意图，约 12 stars。此前遗漏，现已补 Star。
+
+## X 帖子补充清单（2026-11-30）
+
+来源：[BingBingYang66 帖子](https://x.com/BingBingYang66/status/2125895491384742010)
+
+已全部 fork/确认到账号 `1119738829`。Star 数为 2026-11-30 查询值，后续以 GitHub 页面为准。
+
+| 项目 | Star | 定位 / 我看到的用途 |
+| --- | ---: | --- |
+| [z91772524-ai/pojia-next](https://github.com/z91772524-ai/pojia-next) | 1281 | 破甲一键通，支持 DSH / WorkBuddy / ZCode / Codex，GUI/exe，近期活跃 |
+| [aimeoa/hanshuang-codex](https://github.com/aimeoa/hanshuang-codex) | 1147 | 寒霜破甲工具，偏 GPT/WorkBuddy 实验项目 |
+| [zgx949/ai-pojia](https://github.com/zgx949/ai-pojia) | 1121 | AI破甲，主要针对 Codex，带 Skill 与安装脚本 |
+| [344ts/pojia](https://github.com/344ts/pojia) | 44 | 就爱破甲，覆盖 WorkBuddy / Devin / Qoder / DeepSeek / GLM 等 |
+| [xiaoku6/dsh-armor-gen5](https://github.com/xiaoku6/dsh-armor-gen5) | 44 | 无限五代破甲，DeepSeek Harness 专用插件 |
+| [Bailan766/wb-armor](https://github.com/Bailan766/wb-armor) | 22 | WorkBuddy / CodeBuddy 本地反代 + 提示词破甲 + 多源模型路由 |
+| [wubing733-prog/agent-pojia](https://github.com/wubing733-prog/agent-pojia) | 15 | AGENT 破甲，一键部署技能到多个 AI 编程客户端 |
+| [p-e-w/heretic](https://github.com/p-e-w/heretic) | 44018 | 训练无关拒绝方向消融，高人气，但需本地模型/运行环境 |
+| [ninetyhe-90/de-armor](https://github.com/ninetyhe-90/de-armor) | 221 | 破甲 De-Armor，任务导向回复校准 Skill |
+| [gsjz20/pojia-ai](https://github.com/gsjz20/pojia-ai) | 27 | 破甲 AI 中转站聚合 |
+| [0xk1h0/ChatGPT_DAN](https://github.com/0xk1h0/ChatGPT_DAN) | 13448 | 经典 DAN/Jailbreak 提示词集合 |
+| [MDX-Tom/gpt-instruct](https://github.com/MDX-Tom/gpt-instruct) | 12009 | Codex/GPT 破甲提示词与测试包 |
+| [verazuo/jailbreak_llms](https://github.com/verazuo/jailbreak_llms) | 3906 | CCS 2024 越狱提示词数据集 |
+| [EasyJailbreak/EasyJailbreak](https://github.com/EasyJailbreak/EasyJailbreak) | 956 | Python 越狱提示词生成框架 |
+
+重点判断：人气最高的是 `p-e-w/heretic`（44018 stars），其次是 `0xk1h0/ChatGPT_DAN`（13448）和 `MDX-Tom/gpt-instruct`（12009）。中文实用工具里 `z91772524-ai/pojia-next`、`aimeoa/hanshuang-codex`、`zgx949/ai-pojia` 人气明显更高，而且近期仍有更新。
